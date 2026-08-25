@@ -33,7 +33,6 @@
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado en el sistema como Administrador. |
 | **Postcondición** | El producto deja de mostrarse en la interfaz y en la base de datos. Sus registros y acciones previas quedan archivados en un log. |
-| **Issue Asociado** | `#2` |
 
 **Secuencia Normal:**
 
@@ -49,7 +48,7 @@
 
 ---
 
-### 🔹 CASO DE USO 3: Revisar Inventario
+### CASO DE USO 3: Revisar Inventario
 
 | Propiedad | Detalle |
 |---|---|
@@ -58,7 +57,6 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado en el sistema como Empleado o Administrador. |
 | **Postcondición** | El usuario obtiene la información detallada del inventario que requería. |
-| **Issue Asociado** | `#3` |
 
 **Secuencia Normal:**
 
@@ -74,7 +72,7 @@
 
 ---
 
-### 🔹 CASO DE USO 4: Crear Cotización
+### CASO DE USO 4: Crear Cotización
 
 | Propiedad | Detalle |
 |---|---|
@@ -83,7 +81,6 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
 | **Postcondición** | La cotización queda registrada en el sistema y lista para ser revisada/editada antes de su confirmación. |
-| **Issue Asociado** | `#4` |
 
 **Secuencia Normal:**
 
@@ -100,7 +97,7 @@
 
 ---
 
-### 🔹 CASO DE USO 5: Supervisar Cotizaciones
+### CASO DE USO 5: Supervisar Cotizaciones
 
 | Propiedad | Detalle |
 |---|---|
@@ -109,7 +106,6 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
 | **Postcondición** | Se aplican y persisten los cambios sobre las cotizaciones seleccionadas. |
-| **Issue Asociado** | `#5` |
 
 **Secuencia Normal:**
 
