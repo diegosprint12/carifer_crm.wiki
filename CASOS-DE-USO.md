@@ -1,4 +1,3 @@
-# 📋 Especificación de Casos de Uso
 
 ---
 
