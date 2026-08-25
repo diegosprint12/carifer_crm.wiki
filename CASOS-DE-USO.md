@@ -1,6 +1,4 @@
-![Diagrama de Casos de Uso](./docs/diagrama-caso.png)
 
----
 ### CASO DE USO 1: Crear Inventario
 
 | Propiedad | Detalle |
