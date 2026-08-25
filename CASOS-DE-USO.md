@@ -1,7 +1,5 @@
 
----
-
-### 🔹 CASO DE USO 1: Crear Inventario
+### CASO DE USO 1: Crear Inventario
 
 | Propiedad | Detalle |
 |---|---|
@@ -9,14 +7,13 @@
 | **Descripción** | Describe paso a paso el proceso del personal encargado de crear un nuevo producto en el inventario. |
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado como Administrador y tener listos los datos del producto a añadir. |
-| **Postcondición** | El producto queda registrado en el sistema con historial de modificaciones habilitado (cantidades, stock, ventas asociadas). |
-| **Issue Asociado** | `#1` |
+| **Postcondición** | El producto se encuentra registrado, así que ya podrá presentar historial de modificaciones: cantidades, fuera de stock, en que 	ventas ha estado envuelto, etc. |
 
 **Secuencia Normal:**
 
 1. El administrador ingresa al sistema para registrar los nuevos productos.
 2. El sistema carga el formulario de registro (Nombre, Código, Cantidad, Precio).
-3. El administrador completa el formulario y confirma la inserción.
+3. El administrador completa el formulario y confirma la inserción en el sistema.
 4. El sistema almacena los datos, despliega el nuevo producto en pantalla y lo hace visible para los demás usuarios.
 5. El sistema genera un registro de historial visible únicamente por administradores.
 
@@ -27,7 +24,7 @@
 
 ---
 
-### 🔹 CASO DE USO 2: Eliminar Inventario
+### CASO DE USO 2: Eliminar Inventario
 
 | Propiedad | Detalle |
 |---|---|
