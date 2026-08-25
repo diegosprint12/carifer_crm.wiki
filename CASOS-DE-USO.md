@@ -1,4 +1,4 @@
-![Diagrama de Casos de Uso](./docs/DIAGRAMA%20DE%20CASO%20DE%20USO.png)
+![Diagrama de Casos de Uso](./docs/diagrama-caso.png)
 
 
 
