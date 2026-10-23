@@ -7,7 +7,7 @@
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado como Administrador y tener listos los datos del producto a añadir. |
 | **Postcondición** | El producto se encuentra registrado, así que ya podrá presentar historial de modificaciones: cantidades, fuera de stock, en que 	ventas ha estado envuelto, etc. |
-<img width="1879" height="1474" alt="CU01" src="https://github.com/user-attachments/assets/96daa5b8-edde-46da-8ae0-516dbe949c82" />
+<img width="900" height="700" alt="CU01" src="https://github.com/user-attachments/assets/96daa5b8-edde-46da-8ae0-516dbe949c82" />
 
 
 **Secuencia Normal:**
@@ -23,7 +23,6 @@
 * **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
 
-<img width="1300" height="920" alt="CU01" src="https://github.com/user-attachments/assets/e3a9306c-a87b-4726-b50e-cc97506a3574" />
 
 
 ---
