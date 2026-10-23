@@ -7,6 +7,8 @@
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado como Administrador y tener listos los datos del producto a añadir. |
 | **Postcondición** | El producto se encuentra registrado, así que ya podrá presentar historial de modificaciones: cantidades, fuera de stock, en que 	ventas ha estado envuelto, etc. |
+<img width="1879" height="1474" alt="CU01" src="https://github.com/user-attachments/assets/96daa5b8-edde-46da-8ae0-516dbe949c82" />
+
 
 **Secuencia Normal:**
 
