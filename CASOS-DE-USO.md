@@ -21,6 +21,7 @@
 * **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
 
+<img width="1300" height="920" alt="CU01" src="https://github.com/user-attachments/assets/e3a9306c-a87b-4726-b50e-cc97506a3574" />
 
 
 ---
