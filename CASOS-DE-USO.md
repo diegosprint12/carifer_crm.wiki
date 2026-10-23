@@ -13,7 +13,7 @@
 1. El administrador ingresa al sistema para registrar los nuevos productos.
 2. El sistema carga el formulario de registro (Nombre, Código, Cantidad, Precio).
 3. El administrador completa el formulario y confirma la inserción en el sistema.
-4. El sistema almacena los datos, despliega el nuevo producto en pantalla y lo hace visible para los demás usuarios.
+4. El sistema almacena los datos, valida el ID, despliega el nuevo producto en pantalla y lo hace visible para los demás usuarios.
 5. El sistema genera un registro de historial visible únicamente por administradores.
 
 **Excepciones:**
