@@ -1,7 +1,3 @@
-
-<img width="507" height="557" alt="DIAGRAMA DE CASO DE USO" src="https://github.com/user-attachments/assets/cd56baf1-e985-406d-acba-d7b8dc15c88f" />
-
-
 ### CASO DE USO 1: Crear Inventario
 
 | Propiedad | Detalle |
@@ -24,6 +20,8 @@
 
 * **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
+
+
 
 ---
 
