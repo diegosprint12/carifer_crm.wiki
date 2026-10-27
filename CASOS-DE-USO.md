@@ -36,7 +36,7 @@
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado en el sistema como Administrador. |
 | **Postcondición** | El producto deja de mostrarse en la interfaz y en la base de datos. Sus registros y acciones previas quedan archivados en un log. |
-<img width="800" height="800" alt="CU02" src="https://github.com/user-attachments/assets/8fa3937b-e506-41f1-b542-49002a9cdd72" />
+<img width="900" height="700" alt="CU02" src="https://github.com/user-attachments/assets/8fa3937b-e506-41f1-b542-49002a9cdd72" />
 
 
 **Secuencia Normal:**
@@ -62,7 +62,7 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado en el sistema como Empleado o Administrador. |
 | **Postcondición** | El usuario obtiene la información detallada del inventario que requería. |
-<img width="900" height="900" alt="CU03" src="https://github.com/user-attachments/assets/ecb093c1-6f56-4697-908d-d1fc8ed1137d" />
+<img width="800" height="800" alt="CU03" src="https://github.com/user-attachments/assets/ecb093c1-6f56-4697-908d-d1fc8ed1137d" />
 
 **Secuencia Normal:**
 
