@@ -36,7 +36,7 @@
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado en el sistema como Administrador. |
 | **Postcondición** | El producto deja de mostrarse en la interfaz y en la base de datos. Sus registros y acciones previas quedan archivados en un log. |
-<img width="900" height="700" alt="CU02" src="https://github.com/user-attachments/assets/8fa3937b-e506-41f1-b542-49002a9cdd72" />
+<img width="800" height="800" alt="CU02" src="https://github.com/user-attachments/assets/8fa3937b-e506-41f1-b542-49002a9cdd72" />
 
 
 **Secuencia Normal:**
