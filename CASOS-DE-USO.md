@@ -92,7 +92,8 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
 | **Postcondición** | La cotización queda registrada en el sistema y lista para ser revisada/editada antes de su confirmación. |
-<img width="900" height="700" alt="CU04" src="https://github.com/user-attachments/assets/0f4dc8e7-dcc9-4bc4-bb83-8300ed7061c8" />
+<img width="857" height="846" alt="CU04" src="https://github.com/user-attachments/assets/5e440d28-d265-4099-b892-4c728c385221" />
+
 
 **Secuencia Normal:**
 
@@ -118,6 +119,7 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
 | **Postcondición** | Se aplican y persisten los cambios sobre las cotizaciones seleccionadas. |
+<img width="831" height="844" alt="CU05" src="https://github.com/user-attachments/assets/94ada771-18e2-4720-b627-a844bded05ed" />
 
 **Secuencia Normal:**
 
