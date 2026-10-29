@@ -117,7 +117,7 @@
 | **Descripción** | Describe paso a paso la generación de cotizaciones en el software. |
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
-| **Postcondición** | La cotización queda registrada en el sistema y lista para ser revisada/editada antes de su confirmación. |
+| **Postcondición** | La cotización queda registrada en el sistema con estado inicial **Pendiente**, lista para ser revisada/editada antes de su confirmación. |
 <img width="857" height="846" alt="CU04" src="https://github.com/user-attachments/assets/5e440d28-d265-4099-b892-4c728c385221" />
 
 
