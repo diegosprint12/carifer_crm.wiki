@@ -53,6 +53,7 @@
 **Excepciones:**
 
 * **1.a. Cancelación:** El administrador cancela la alerta de eliminación; finaliza el caso de uso.
+* **1.b. ID inexistente:** El producto ya ha sido eliminado, pero no se ha refrescado el panel. 
 
 ---
 
