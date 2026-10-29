@@ -141,21 +141,48 @@
 | Propiedad | Detalle |
 |---|---|
 | **ID / Nombre** | `CU-06`: Supervisar Cotizaciones |
-| **Descripción** | Proceso mediante el cual el personal autorizado audita, edita, confirma o elimina cotizaciones. |
+| **Descripción** | Proceso mediante el cual el personal autorizado audita y revisa cotizaciones. |
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
-| **Postcondición** | Se aplican y persisten los cambios sobre las cotizaciones seleccionadas. |
+| **Postcondición** | Se obtuvieron los datos del propósito de revisión |
 <img width="831" height="844" alt="CU05" src="https://github.com/user-attachments/assets/94ada771-18e2-4720-b627-a844bded05ed" />
 
 **Secuencia Normal:**
 
-1. El usuario ingresa al módulo de supervisión.
-2. El sistema carga las cotizaciones activas pendientes por revisión.
-3. El usuario selecciona una acción: editar, confirmar o eliminar una cotización.
-4. El sistema despliega un cuadro modal de advertencia para confirmar la acción.
-5. El usuario confirma la operación y el sistema muestra un aviso de validación del cambio.
+1. El usuario ingresa al módulo de cotizaciones.
+2. El sistema carga las cotizaciones que no estén archivadas.
+3. El usuario selecciona y expande cualquiera de las cotizaciones con **"Ver más detalles"**.
+4. El sistema despliega la cotización completa.
+5. El usuario revisa los datos y estado de la cotización.
 
 **Excepciones:**
 
 * **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
 * **1.b. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
+
+### CASO DE USO 7: Editar Cotizaciones
+
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-07`: Editar Cotizaciones |
+| **Descripción** | Proceso mediante el cual el personal autorizado edita cotizaciones. |
+| **Actores** | Empleado, Administrador |
+| **Precondición** | Estar autenticado como Empleado o Administrador. |
+| **Postcondición** | Se aplican y persisten los cambios sobre las cotizaciones seleccionadas. |
+<img width="911" height="881" alt="CU07" src="https://github.com/user-attachments/assets/586d6fff-955a-494c-9018-f88dbab8bb99" />
+
+**Secuencia Normal:**
+
+1. El usuario ingresa al módulo de **cotizaciones**.
+2. El sistema carga las cotizaciones activas pendientes por revisión.
+3. El usuario selecciona la opción de editar.
+4. El sistema muestra el formulario con campos bloqueados y otros disponibles para edición.
+5. El usuario confirma la operación y el sistema muestra un aviso de validación del cambio.
+
+**Excepciones:**
+
+* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
+* **1.b. Cancelación:** El usuario cancela manualmente la operación.
+* **1.c. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
+
+
