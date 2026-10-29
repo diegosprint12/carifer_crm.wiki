@@ -66,7 +66,8 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado en el sistema como Empleado o Administrador. |
 | **Postcondición** | El usuario obtiene la información detallada del inventario que requería. |
-<img width="800" height="800" alt="CU03" src="https://github.com/user-attachments/assets/ecb093c1-6f56-4697-908d-d1fc8ed1137d" />
+<img width="844" height="878" alt="CU03" src="https://github.com/user-attachments/assets/3e0ea9d3-81e9-4e5c-a736-b0a381220a39" />
+
 
 **Secuencia Normal:**
 
