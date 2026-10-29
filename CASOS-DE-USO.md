@@ -186,3 +186,28 @@
 * **1.c. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
 
 
+### CASO DE USO 8: Confirmar Cotización
+
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-08`: Confirmar Cotizaciones |
+| **Descripción** | Proceso mediante el cual el personal autorizado confirma cotizaciones. |
+| **Actores** | Empleado, Administrador |
+| **Precondición** | Estar autenticado como Empleado o Administrador, expresa autorización y confirmación del cliente |
+| **Postcondición** | Se confirma la cotización y entra a categoría de cotizaciones cerradas. |
+<img width="911" height="881" alt="CU07" src="https://github.com/user-attachments/assets/586d6fff-955a-494c-9018-f88dbab8bb99" />
+
+**Secuencia Normal:**
+
+1. El usuario ingresa al módulo de **cotizaciones**.
+2. El sistema carga las cotizaciones activas pendientes por revisión.
+3. El usuario selecciona **"Ver más detalles"**.
+4. El sistema despliega la cotización completa.
+5. El usuario presiona el botón de confirmación.
+6. El sistema despliega un modal de advertencia confirmando la acción.
+7. La cotización cambia su estado a Confirmado y entra en la categoría **"Cerradas"**.
+
+**Excepciones:**
+
+* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
+* **1.b. Cancelación:** El usuario cancela manualmente la operación.
