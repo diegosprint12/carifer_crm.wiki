@@ -195,7 +195,8 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador, expresa autorización y confirmación del cliente |
 | **Postcondición** | Se confirma la cotización y entra a categoría de cotizaciones cerradas. |
-<img width="911" height="881" alt="CU07" src="https://github.com/user-attachments/assets/586d6fff-955a-494c-9018-f88dbab8bb99" />
+<img width="872" height="908" alt="CU08" src="https://github.com/user-attachments/assets/9937ddef-bbe6-4cd3-b684-7cabce5530bc" />
+
 
 **Secuencia Normal:**
 
