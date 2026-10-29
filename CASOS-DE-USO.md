@@ -55,11 +55,11 @@
 
 ---
 
-### CASO DE USO 2: Eliminar Inventario
+### CASO DE USO 3: Eliminar Inventario
 
 | Propiedad | Detalle |
 |---|---|
-| **ID / Nombre** | `CU-02`: Eliminar Inventario |
+| **ID / Nombre** | `CU-03`: Eliminar Inventario |
 | **Descripción** | Describe paso a paso el proceso de eliminación de un producto del inventario. |
 | **Actores** | Administrador |
 | **Precondición** | Estar autenticado en el sistema como Administrador. |
@@ -83,11 +83,11 @@
 
 ---
 
-### CASO DE USO 3: Revisar Inventario
+### CASO DE USO 4: Revisar Inventario
 
 | Propiedad | Detalle |
 |---|---|
-| **ID / Nombre** | `CU-03`: Revisar Inventario |
+| **ID / Nombre** | `CU-04`: Revisar Inventario |
 | **Descripción** | Describe la consulta general del inventario por parte del personal. |
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado en el sistema como Empleado o Administrador. |
@@ -109,11 +109,11 @@
 
 ---
 
-### CASO DE USO 4: Crear Cotización
+### CASO DE USO 5: Crear Cotización
 
 | Propiedad | Detalle |
 |---|---|
-| **ID / Nombre** | `CU-04`: Crear Cotización |
+| **ID / Nombre** | `CU-05`: Crear Cotización |
 | **Descripción** | Describe paso a paso la generación de cotizaciones en el software. |
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
@@ -136,11 +136,11 @@
 
 ---
 
-### CASO DE USO 5: Supervisar Cotizaciones
+### CASO DE USO 6: Supervisar Cotizaciones
 
 | Propiedad | Detalle |
 |---|---|
-| **ID / Nombre** | `CU-05`: Supervisar Cotizaciones |
+| **ID / Nombre** | `CU-06`: Supervisar Cotizaciones |
 | **Descripción** | Proceso mediante el cual el personal autorizado audita, edita, confirma o elimina cotizaciones. |
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador. |
