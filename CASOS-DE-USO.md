@@ -26,6 +26,32 @@
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
 
 
+### CASO DE USO 2: Editar Inventario
+
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-02`: Crear Inventario |
+| **Descripción** | Describe paso a paso el proceso del personal encargado de editar un producto existente en el inventario. |
+| **Actores** | Administrador, Empleado |
+| **Precondición** | Estar autenticado como Administrador/Empleado, el producto debe estar registrado/creado. |
+| **Postcondición** | El producto se habrá editado y podrá visualizar los cambios en la tarjeta del producto |
+<img width="836" height="864" alt="CU02" src="https://github.com/user-attachments/assets/e4a1e4de-a3c3-43e9-aba2-8b25a153fda9" />
+
+
+
+
+**Secuencia Normal:**
+
+1. El administrador/empleado ingresa al sistema para editar el producto.
+2. El sistema carga el formulario de registro con algunos campos bloqueados y otros modificables.
+3. El administrador cambia campos en el formulario y confirma la edición en el sistema.
+4. El sistema almacena los nuevos datos, valida el ID, despliega el producto editado en pantalla y lo hace visible para los demás usuarios.
+5. El sistema genera un registro de las acciones, en este caso fue editado.
+
+**Excepciones:**
+
+* **1.a. ID inexistente:** Si se está editando un producto fantasma que no ha sido refrescado. 
+* **1.b. Cancelación:** Si el administrador cancela la edición, finaliza el caso de uso.
 
 ---
 
