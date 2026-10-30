@@ -1,3 +1,29 @@
+## GESTIÓN DE USUARIOS Y ROLES
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-01`: Registrar Administrador |
+| **Descripción** | Describe paso a paso el proceso del rol de **Superadministrador** para crear usuarios **Administradores** |
+| **Actores** | Superadministrador |
+| **Precondición** | Estar autenticado como Administrador y tener listos los datos del producto a añadir. |
+| **Postcondición** | El producto se encuentra registrado, así que ya podrá presentar historial de modificaciones: cantidades, si está fuera de stock, en qué ventas ha estado envuelto, etc. |
+
+**Secuencia Normal:**
+
+1. El administrador ingresa al sistema para registrar los nuevos productos.
+2. El sistema carga el formulario de registro (Nombre, Código, Cantidad, Precio).
+3. El administrador completa el formulario y confirma la inserción en el sistema.
+4. El sistema almacena los datos, valida el ID, despliega el nuevo producto en pantalla y lo hace visible para los demás usuarios.
+5. El sistema genera un registro de las acciones, iniciando siempre por la creación.
+
+**Excepciones:**
+
+* **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
+* **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
+
+---
+## LOGIN Y AUTENTICACIÓN
+
+
 ## MÓDULO INVENTARIO Y COTIZACIONES
 ### CASO DE USO 1: Crear Inventario
 
