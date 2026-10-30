@@ -160,6 +160,8 @@
 * **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
 * **1.b. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
 
+---
+
 ### CASO DE USO 7: Editar Cotizaciones
 
 | Propiedad | Detalle |
@@ -185,6 +187,7 @@
 * **1.b. Cancelación:** El usuario cancela manualmente la operación.
 * **1.c. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
 
+---
 
 ### CASO DE USO 8: Confirmar Cotización
 
@@ -207,6 +210,34 @@
 5. El usuario presiona el botón de confirmación.
 6. El sistema despliega un modal de advertencia confirmando la acción.
 7. La cotización cambia su estado a Confirmado y entra en la categoría **"Cerradas"**.
+
+**Excepciones:**
+
+* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
+* **1.b. Cancelación:** El usuario cancela manualmente la operación.
+
+### CASO DE USO 9: Eliminar Cotización
+
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-09`: Eliminar Cotizaciones |
+| **Descripción** | Proceso mediante el cual el personal autorizado elimina cotizaciones. |
+| **Actores** | Administrador |
+| **Precondición** | Estar autenticado como Administrador, la cotización debe estar en estado **Pendiente** |
+| **Postcondición** | Se elimina/cancela la cotización del sistema y DB |
+<img width="898" height="879" alt="CU09" src="https://github.com/user-attachments/assets/9df08e41-9eb9-4311-8920-5ff26fd28304" />
+
+
+
+**Secuencia Normal:**
+
+1. El usuario ingresa al módulo de **cotizaciones**.
+2. El sistema carga las cotizaciones activas pendientes por revisión.
+3. El usuario selecciona **"Ver más detalles"**.
+4. El sistema despliega la cotización completa.
+5. El usuario presiona el botón de eliminación.
+6. El sistema despliega un modal de advertencia confirmando la acción.
+7. La cotización es borrada del sistema y se actualizará el módulo.
 
 **Excepciones:**
 
