@@ -68,7 +68,26 @@
 * **1.a. Cancelación:** Si el superadministrador cancela la modificación, finaliza el caso de uso.
 ---
 ## LOGIN Y AUTENTICACIÓN
+### CASO DE USO 1: Iniciar Sesión
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-01`: Iniciar Sesión |
+| **Descripción** | Describe paso a paso el proceso de inicio de sesión de los usuarios |
+| **Actores** | Superadministrador, Administrador, Empleado |
+| **Precondición** | No haber iniciado sesión y tener credenciales de usuario |
+| **Postcondición** | El usuario accederá al software bajo su rol |
+<img width="600" height="600" alt="CU04" src="https://github.com/user-attachments/assets/fac54689-4843-4595-84c3-343dd527fa21" />
 
+**Secuencia Normal:**
+
+1. El Usuario ingresa al software, aparecerá el formulario de autenticación.
+2. El usuario rellena el formulario.
+3. El sistema valida las credenciales y permite el ingreso.
+4. El Usuario está dentro del software bajo su rol.
+
+**Excepciones:**
+
+* **1.a Campos vacíos:** Si el usuario no rellena el formulario, no podrá entrar.
 
 ## MÓDULO INVENTARIO Y COTIZACIONES
 ### CASO DE USO 1: Crear Inventario
