@@ -6,7 +6,7 @@
 | **Descripción** | Describe paso a paso el proceso del rol de **Superadministrador** para crear usuarios **Administradores** |
 | **Actores** | Superadministrador |
 | **Precondición** | Estar autenticado como Superadministrador y tener listos los datos del administrador a registrar. |
-| **Postcondición** | El administrador ya podrá registrarse y utilizar sus credenciales para loguearse |
+| **Postcondición** | El administrador podrá utilizar sus credenciales para loguearse |
 <img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/6866aef9-2e6f-4c9e-952f-6c5d260d7db9" />
 
 **Secuencia Normal:**
@@ -26,18 +26,19 @@
 | Propiedad | Detalle |
 |---|---|
 | **ID / Nombre** | `CU-02`: Registrar Empleado |
-| **Descripción** | Describe paso a paso el proceso del rol de **Administrador** para crear usuarios **Empleados** |
+| **Descripción** | Describe paso a paso el proceso de creación de usuarios tipo **Empleados** |
 | **Actores** | Superadministrador, Administrador |
-| **Precondición** | Estar autenticado como Superadministrador y tener listos los datos del administrador a registrar. |
-| **Postcondición** | El administrador ya podrá registrarse y utilizar sus credenciales para loguearse |
-<img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/6866aef9-2e6f-4c9e-952f-6c5d260d7db9" />
+| **Precondición** | Estar autenticado como Superadministrador/Administrador y tener listos los datos del empleado a registrar. |
+| **Postcondición** | El Empleado podrá utilizar sus credenciales para loguearse |
+<img width="600" height="600" alt="CU03" src="https://github.com/user-attachments/assets/eac2e514-fe43-4d59-9d68-3203436261cf" />
+
 
 **Secuencia Normal:**
 
-1. El Superadministrador ingresa al panel de gestión de usuarios y roles.
-2. Selecciona el registro de administrador.
-3. El Superadministrador completa el formulario de registro.
-4. El sistema almacena los datos, y aparecerá en pantalla el nuevo usuario de administrador.
+1. El Superadministrador/Administrador ingresa al panel de gestión de usuarios y roles.
+2. Selecciona el registro de Empleado.
+3. El Superadministrador/Administrador completa el formulario de registro.
+4. El sistema almacena los datos, y aparecerá en pantalla el nuevo usuario tipo Empleado.
 
 **Excepciones:**
 
