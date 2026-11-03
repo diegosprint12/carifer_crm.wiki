@@ -88,6 +88,28 @@
 **Excepciones:**
 
 * **1.a Campos vacíos:** Si el usuario no rellena el formulario, no podrá entrar.
+---
+### CASO DE USO 2: Cerrar Sesión
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-02`: Cerrar Sesión |
+| **Descripción** | Describe paso a paso el proceso de cierre de sesión de los usuarios |
+| **Actores** | Superadministrador, Administrador, Empleado |
+| **Precondición** | Haber iniciado sesión como algún tipo de usuario |
+| **Postcondición** | El usuario destruirá la sesión de forma segura |
+<img width="600" height="600" alt="600" src="https://github.com/user-attachments/assets/2c367e1d-47b1-4f26-be55-72cce585da24" />
+
+
+**Secuencia Normal:**
+
+1. El Usuario tiene sesión activa y se dirige hacia el panel de perfil.
+2. El Usuario selecciona cerrar sesión.
+3. El sistema destruye la sesión.
+4. El Usuario retorna al formulario de inicio de sesión.
+
+**Excepciones:**
+
+* **1.a Cancelación:** El usuario cancela la acción en el modal de confirmación.
 
 ## MÓDULO INVENTARIO Y COTIZACIONES
 ### CASO DE USO 1: Crear Inventario
