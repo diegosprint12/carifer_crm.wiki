@@ -54,8 +54,7 @@
 | **Actores** | Superadministrador, Administrador |
 | **Precondición** | Estar autenticado como Superadministrador. |
 | **Postcondición** | El usuario percibirá un cambio de rol |
-
-
+<img width="600" height="600" alt="CU03" src="https://github.com/user-attachments/assets/5b2b6190-1c95-4b94-890f-30d19d83b594" />
 
 **Secuencia Normal:**
 
