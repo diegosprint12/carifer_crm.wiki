@@ -7,7 +7,8 @@
 | **Actores** | Superadministrador |
 | **Precondición** | Estar autenticado como Superadministrador y tener listos los datos del administrador a registrar. |
 | **Postcondición** | El administrador podrá utilizar sus credenciales para loguearse |
-<img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/6866aef9-2e6f-4c9e-952f-6c5d260d7db9" />
+<img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/931297d5-0578-41a9-9fa1-b2eb9e86c12a" />
+
 
 **Secuencia Normal:**
 
