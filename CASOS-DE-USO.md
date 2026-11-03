@@ -1,4 +1,5 @@
 ## GESTIÓN DE USUARIOS Y ROLES
+### CASO DE USO 1: Registrar Administrador
 | Propiedad | Detalle |
 |---|---|
 | **ID / Nombre** | `CU-01`: Registrar Administrador |
@@ -21,6 +22,27 @@
 * **1.b. Cancelación:** Si el superadministrador cancela el registro, finaliza el caso de uso.
 
 ---
+### CASO DE USO 2: Registrar Empleado
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-02`: Registrar Empleado |
+| **Descripción** | Describe paso a paso el proceso del rol de **Administrador** para crear usuarios **Empleados** |
+| **Actores** | Superadministrador, Administrador |
+| **Precondición** | Estar autenticado como Superadministrador y tener listos los datos del administrador a registrar. |
+| **Postcondición** | El administrador ya podrá registrarse y utilizar sus credenciales para loguearse |
+<img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/6866aef9-2e6f-4c9e-952f-6c5d260d7db9" />
+
+**Secuencia Normal:**
+
+1. El Superadministrador ingresa al panel de gestión de usuarios y roles.
+2. Selecciona el registro de administrador.
+3. El Superadministrador completa el formulario de registro.
+4. El sistema almacena los datos, y aparecerá en pantalla el nuevo usuario de administrador.
+
+**Excepciones:**
+
+* **1.a. Nombre duplicado:** Los nombres deben ser diferentes, si está duplicado, el registro fallará.
+* **1.b. Cancelación:** Si el superadministrador cancela el registro, finaliza el caso de uso.
 ## LOGIN Y AUTENTICACIÓN
 
 
