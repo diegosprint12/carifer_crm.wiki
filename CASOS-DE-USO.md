@@ -17,7 +17,7 @@
 
 **Excepciones:**
 
-* **1.a. Nombre duplicado:**Los nombres deben ser diferentes, si está duplicado, el registro fallará.
+* **1.a. Nombre duplicado:** Los nombres deben ser diferentes, si está duplicado, el registro fallará.
 * **1.b. Cancelación:** Si el superadministrador cancela el registro, finaliza el caso de uso.
 
 ---
