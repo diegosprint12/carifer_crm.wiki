@@ -45,6 +45,29 @@
 
 * **1.a. Nombre duplicado:** Los nombres deben ser diferentes, si está duplicado, el registro fallará.
 * **1.b. Cancelación:** Si el superadministrador cancela el registro, finaliza el caso de uso.
+---
+### CASO DE USO 3: Modificación de Roles
+| Propiedad | Detalle |
+|---|---|
+| **ID / Nombre** | `CU-03`: Modificación de Roles |
+| **Descripción** | Describe paso a paso el proceso de creación de usuarios tipo **Empleados** |
+| **Actores** | Superadministrador, Administrador |
+| **Precondición** | Estar autenticado como Superadministrador. |
+| **Postcondición** | El usuario percibirá un cambio de rol |
+
+
+
+**Secuencia Normal:**
+
+1. El Superadministrador ingresa al panel de gestión de usuarios y roles.
+2. Selecciona un usuario para modificar.
+3. El Superadministrador cambia el rol según convenga.
+4. El sistema cargará el nuevo rol del usuario.
+
+**Excepciones:**
+
+* **1.a. Cancelación:** Si el superadministrador cancela la modificación, finaliza el caso de uso.
+---
 ## LOGIN Y AUTENTICACIÓN
 
 
