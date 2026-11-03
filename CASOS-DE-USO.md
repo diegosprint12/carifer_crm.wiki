@@ -110,7 +110,7 @@
 **Excepciones:**
 
 * **1.a Cancelación:** El usuario cancela la acción en el modal de confirmación.
-
+---
 ## MÓDULO INVENTARIO Y COTIZACIONES
 ### CASO DE USO 1: Crear Inventario
 
@@ -138,7 +138,7 @@
 
 * **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
-
+---
 
 ### CASO DE USO 2: Editar Inventario
 
@@ -329,7 +329,7 @@
 
 * **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
 * **1.b. Cancelación:** El usuario cancela manualmente la operación.
-
+---
 ### CASO DE USO 9: Eliminar Cotización
 
 | Propiedad | Detalle |
