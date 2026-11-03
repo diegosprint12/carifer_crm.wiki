@@ -4,21 +4,21 @@
 | **ID / Nombre** | `CU-01`: Registrar Administrador |
 | **Descripción** | Describe paso a paso el proceso del rol de **Superadministrador** para crear usuarios **Administradores** |
 | **Actores** | Superadministrador |
-| **Precondición** | Estar autenticado como Administrador y tener listos los datos del producto a añadir. |
-| **Postcondición** | El producto se encuentra registrado, así que ya podrá presentar historial de modificaciones: cantidades, si está fuera de stock, en qué ventas ha estado envuelto, etc. |
+| **Precondición** | Estar autenticado como Superadministrador y tener listos los datos del administrador a registrar. |
+| **Postcondición** | El administrador ya podrá registrarse y utilizar sus credenciales para loguearse |
+<img width="600" height="600" alt="CU01" src="https://github.com/user-attachments/assets/6866aef9-2e6f-4c9e-952f-6c5d260d7db9" />
 
 **Secuencia Normal:**
 
-1. El administrador ingresa al sistema para registrar los nuevos productos.
-2. El sistema carga el formulario de registro (Nombre, Código, Cantidad, Precio).
-3. El administrador completa el formulario y confirma la inserción en el sistema.
-4. El sistema almacena los datos, valida el ID, despliega el nuevo producto en pantalla y lo hace visible para los demás usuarios.
-5. El sistema genera un registro de las acciones, iniciando siempre por la creación.
+1. El Superadministrador ingresa al panel de gestión de usuarios y roles.
+2. Selecciona el registro de administrador.
+3. El Superadministrador completa el formulario de registro.
+4. El sistema almacena los datos, y aparecerá en pantalla el nuevo usuario de administrador.
 
 **Excepciones:**
 
-* **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
-* **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
+* **1.a. Nombre duplicado:**Los nombres deben ser diferentes, si está duplicado, el registro fallará.
+* **1.b. Cancelación:** Si el superadministrador cancela el registro, finaliza el caso de uso.
 
 ---
 ## LOGIN Y AUTENTICACIÓN
