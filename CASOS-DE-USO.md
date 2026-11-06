@@ -339,7 +339,8 @@
 | **Actores** | Empleado, Administrador |
 | **Precondición** | Estar autenticado como Empleado o Administrador; cliente no aceptó términos |
 | **Postcondición** | Se rechaza la cotización y entra a categoría de cotizaciones cerradas. |
-<img width="872" height="908" alt="CU08" src="https://github.com/user-attachments/assets/9937ddef-bbe6-4cd3-b684-7cabce5530bc" />
+<img width="600" height="600" alt="CU09" src="https://github.com/user-attachments/assets/ef219504-e34d-43f9-9652-a7f33d8c1c72" />
+
 
 
 **Secuencia Normal:**
