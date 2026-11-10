@@ -51,3 +51,21 @@
    * **Cancela(Excepción 1.a):** Finaliza el proceso sin guardar los cambios.
    * **Confirma y Guarda:** Envía la solicitud para actualizar el rol directamente en la base de datos.
 3. **Respuesta del Sistema:** El sistema procesa la actualización, carga el nuevo rol del usuario en pantalla y finaliza el proceso con éxito.
+## LOGIN Y AUTENTICACIÓN
+### `DA-01`: Iniciar Sesión
+
+* **Caso de Uso Relacionado:** `CU-01`: Login
+* **Actores Involucrados:** Superadmin / Admin / Empleado
+
+<img width="457" height="1580" alt="DA01" src="https://github.com/user-attachments/assets/89e3152f-301e-463f-a40c-58482f9b5f1a" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario (Superadmin, Admin o Empleado) ingresa al software y visualiza el formulario de autenticación, procediendo a rellenarlo.
+2. **Validación de Campos:** El sistema evalúa si existen campos vacíos:
+   * **Sí (Excepción 1.a):** Muestra una alerta indicando que hay campos vacíos y que no podrá entrar, retornando al formulario.
+   * **No / Datos completos:** El sistema procede a validar las credenciales ingresadas.
+3. **Validación de Credenciales:** El sistema comprueba si las credenciales son válidas:
+   * **No:** Muestra un error de autenticación y devuelve el flujo al llenado del formulario.
+   * **Sí:** Permite el ingreso, carga el rol correspondiente según el usuario y finaliza el proceso con éxito.
