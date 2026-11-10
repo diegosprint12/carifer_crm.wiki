@@ -69,3 +69,19 @@
 3. **Validación de Credenciales:** El sistema comprueba si las credenciales son válidas:
    * **No:** Muestra un error de autenticación y devuelve el flujo al llenado del formulario.
    * **Sí:** Permite el ingreso, carga el rol correspondiente según el usuario y finaliza el proceso con éxito.
+
+### `DA-02`: Cerrar Sesión
+
+* **Caso de Uso Relacionado:** `CU-02`: Cerrar Sesión
+* **Actores Involucrados:** Superadmin / Admin / Empleado
+
+<img width="378" height="1098" alt="DA02" src="https://github.com/user-attachments/assets/affd50a8-cfa3-4396-bf61-fde1da082feb" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario con sesión activa se dirige hacia el panel de perfil y selecciona la opción de cerrar sesión.
+2. **Confirmación:** El sistema plantea una compuerta de decisión sobre la confirmación del cierre de sesión:
+   * **Cancela / Excepción 1.a:** El usuario cancela la acción y finaliza el proceso sin alterar la sesión.
+   * **Confirma:** El sistema procede a destruir la sesión activa del usuario.
+3. **Respuesta del Sistema:** El sistema ejecuta la redirección, retornando al usuario al formulario de inicio de sesión y finalizando el flujo.
