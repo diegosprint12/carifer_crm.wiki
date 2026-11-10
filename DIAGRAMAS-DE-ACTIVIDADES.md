@@ -1,4 +1,5 @@
-### `DA-01`: Diagrama de Actividades - Registrar Administrador
+## GESTIÓN DE USUARIOS
+### `DA-01`: Registrar Administrador
 
 * **Caso de Uso Relacionado:** `CU-01`: Registro Administrador
 * **Actores Involucrados:** Superadministrador
