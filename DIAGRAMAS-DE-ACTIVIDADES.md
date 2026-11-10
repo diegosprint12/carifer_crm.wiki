@@ -149,6 +149,6 @@
 **Descripción del Flujo:**
 
 1. **Inicio:** El usuario entra al panel de productos y el sistema carga todos los productos registrados.
-2. **Visualización y Consulta:** El Administrador o Empleado visualiza los datos detallados en detalle, evaluando si se aplica algún filtro de búsqueda:
+2. **Visualización y Consulta:** El Administrador o Empleado visualiza los datos detallados , evaluando si se aplica algún filtro de búsqueda:
    * **Sí / Sin resultados / Excepción 1.a:** El sistema muestra un mensaje de "No retornaron resultados" y permite volver a la visualización de datos.
    * **No / Visualización normal:** El usuario finaliza la consulta, cerrando el panel de productos o destruyendo la sesión para dar por concluido el flujo.
