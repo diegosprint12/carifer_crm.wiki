@@ -137,3 +137,18 @@
    * **Cancela / Excepción 1.a:** El administrador cancela la alerta de eliminación y finaliza el proceso.
    * **Confirma advertencia:** El administrador acepta la acción.
 3. **Respuesta del Sistema:** El sistema guarda un registro log con el historial del producto, procede a eliminar el producto de la base de datos y confirma el éxito de la operación en pantalla, finalizando el flujo.
+
+### `DA-04`: Revisar Inventario
+
+* **Caso de Uso Relacionado:** `CU-04`: Revisar Inventario
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="531" height="1231" alt="DA04" src="https://github.com/user-attachments/assets/8a539625-f949-40b6-9f7b-5cfcf8fe8f19" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario entra al panel de productos y el sistema carga todos los productos registrados.
+2. **Visualización y Consulta:** El Administrador o Empleado visualiza los datos detallados en detalle, evaluando si se aplica algún filtro de búsqueda:
+   * **Sí / Sin resultados / Excepción 1.a:** El sistema muestra un mensaje de "No retornaron resultados" y permite volver a la visualización de datos.
+   * **No / Visualización normal:** El usuario finaliza la consulta, cerrando el panel de productos o destruyendo la sesión para dar por concluido el flujo.
