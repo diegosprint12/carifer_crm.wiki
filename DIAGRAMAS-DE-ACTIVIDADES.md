@@ -120,3 +120,20 @@
    * **Cancela / Excepción 1.a:** El usuario cancela la edición y finaliza el proceso.
    * **Confirma edición:** Pasa a almacenar los nuevos datos, validar el ID y desplegar el producto actualizado en pantalla.
 3. **Respuesta del Sistema:** El sistema almacena los cambios, genera un registro de la acción de edición en la bitácora y finaliza el flujo con éxito.
+
+
+### `DA-03`: Eliminar Inventario
+
+* **Caso de Uso Relacionado:** `CU-03`: Eliminar Inventario
+* **Actores Involucrados:** Administrador
+
+<img width="472" height="1101" alt="DA03" src="https://github.com/user-attachments/assets/d7de6813-6aed-415e-9dce-98d876f970d8" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El Administrador ingresa a la sección de inventario para eliminar un producto, y el sistema carga la lista de productos disponibles.
+2. **Selección y Advertencia:** El administrador selecciona el botón de acción de eliminación, y el sistema muestra una advertencia evaluando la decisión:
+   * **Cancela / Excepción 1.a:** El administrador cancela la alerta de eliminación y finaliza el proceso.
+   * **Confirma advertencia:** El administrador acepta la acción.
+3. **Respuesta del Sistema:** El sistema guarda un registro log con el historial del producto, procede a eliminar el producto de la base de datos y confirma el éxito de la operación en pantalla, finalizando el flujo.
