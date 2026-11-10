@@ -144,7 +144,7 @@
 
 | Propiedad | Detalle |
 |---|---|
-| **ID / Nombre** | `CU-02`: Crear Inventario |
+| **ID / Nombre** | `CU-02`: Editar Inventario |
 | **Descripción** | Describe paso a paso el proceso del personal encargado de editar un producto existente en el inventario. |
 | **Actores** | Administrador, Empleado |
 | **Precondición** | Estar autenticado como Administrador/Empleado, el producto debe estar registrado/creado. |
@@ -164,8 +164,7 @@
 
 **Excepciones:**
 
-* **1.a. ID inexistente:** Si se está editando un producto fantasma que no ha sido refrescado. 
-* **1.b. Cancelación:** Si el administrador cancela la edición, finaliza el caso de uso.
+* **1.a. Cancelación:** Si el administrador cancela la edición, finaliza el caso de uso.
 
 ---
 
