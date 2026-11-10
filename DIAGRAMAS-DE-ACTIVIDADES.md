@@ -91,7 +91,8 @@
 
 * **Caso de Uso Relacionado:** `CU-01`: Crear Inventario
 * **Actores Involucrados:** Admin
-<img width="585" height="1763" alt="DA01" src="https://github.com/user-attachments/assets/620e14ed-a7e0-434f-8ab6-8b2fe4f3785a" />
+<img width="585" height="1763" alt="DA01" src="https://github.com/user-attachments/assets/b4829636-4971-4c56-ac7f-3794f8a40499" />
+
 
 
 **Descripción del Flujo:**
