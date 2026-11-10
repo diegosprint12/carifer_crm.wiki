@@ -105,3 +105,18 @@
    * **Sí / Excepción 1.a:** Aborta la inserción, muestra un error de código, permitiendo al administrador corregir los datos del producto y repetir el llenado del formulario.
    * **No / Código Único:** Almacena los datos, despliega el producto en pantalla haciéndolo visible, genera un registro automático en la bitácora de auditoría y finaliza con éxito. 
  
+### `DA-02`: Editar Inventario
+
+* **Caso de Uso Relacionado:** `CU-02`: Editar Inventario
+* **Actores Involucrados:** Administrador / Empleado
+
+<img width="444" height="1206" alt="DA02" src="https://github.com/user-attachments/assets/a0b9d4b4-1349-47b2-8fb2-6ae7dc3a8ffc" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El Administrador o Empleado ingresa al sistema para editar el producto, y el sistema carga el formulario con campos bloqueados y modificables.
+2. **Formulario:** El usuario cambia los campos requeridos en el formulario y confirma la edición, evaluando la acción a realizar:
+   * **Cancela / Excepción 1.a:** El usuario cancela la edición y finaliza el proceso.
+   * **Confirma edición:** Pasa a almacenar los nuevos datos, validar el ID y desplegar el producto actualizado en pantalla.
+3. **Respuesta del Sistema:** El sistema almacena los cambios, genera un registro de la acción de edición en la bitácora y finaliza el flujo con éxito.
