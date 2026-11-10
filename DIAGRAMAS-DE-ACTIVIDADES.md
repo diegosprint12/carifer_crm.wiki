@@ -39,13 +39,13 @@
 
 * **Caso de Uso Relacionado:** `CU-03`: Modificación de Roles
 * **Actores Involucrados:** Superadministrador
+<img width="393" height="1208" alt="DA03" src="https://github.com/user-attachments/assets/6b1853b3-b724-4454-bb06-82c2258a3a09" />
 
-![DA-03 Modificación de Roles](
 
 **Descripción del Flujo:**
 
-1. **Inicio:** El Superadministrador ingresa al panel de gestión de usuarios y roles y selecciona un usuario para modificar[cite: 7].
-2. **Acción:** Cambia el rol según convenga y decide la acción a realizar en el punto de decisión[cite: 7]:
-   * **Cancela / Excepción 1.a:** Finaliza el proceso sin guardar los cambios[cite: 7].
-   * **Confirma y Guarda:** Envía la solicitud para actualizar el rol directamente en la base de datos[cite: 7].
-3. **Respuesta del Sistema:** El sistema (CARIFER CRM) procesa la actualización, carga el nuevo rol del usuario en pantalla y finaliza el proceso con éxito[cite: 7].
+1. **Inicio:** El Superadministrador ingresa al panel de gestión de usuarios y roles y selecciona un usuario para modificar.
+2. **Acción:** Cambia el rol según convenga y decide la acción a realizar en el punto de decisión:
+   * **Cancela(Excepción 1.a):** Finaliza el proceso sin guardar los cambios.
+   * **Confirma y Guarda:** Envía la solicitud para actualizar el rol directamente en la base de datos.
+3. **Respuesta del Sistema:** El sistema procesa la actualización, carga el nuevo rol del usuario en pantalla y finaliza el proceso con éxito.
