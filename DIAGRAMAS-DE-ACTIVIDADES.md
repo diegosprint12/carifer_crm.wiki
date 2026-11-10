@@ -39,7 +39,7 @@
 
 * **Caso de Uso Relacionado:** `CU-03`: Modificación de Roles
 * **Actores Involucrados:** Superadministrador
-<img width="394" height="1208" alt="DA03" src="https://github.com/user-attachments/assets/f2601974-69ac-437f-970a-1130efcade3e" />
+<img width="477" height="1712" alt="DA03" src="https://github.com/user-attachments/assets/3099222a-e88f-46ef-98ea-4a9af9b13964" />
 
 
 
