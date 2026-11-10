@@ -136,7 +136,7 @@
 
 **Excepciones:**
 
-* **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código único (generado automáticamente por la base de datos) no. Si existe duplicado, se aborta la inserción.
+* **1.a. Código duplicado:** El sistema es *case insensitive*. Los nombres pueden repetirse, pero el código comercial único, ingresado manualmente por el usuario correspondiente, no.
 * **1.b. Cancelación:** Si el administrador cancela el registro, finaliza el caso de uso.
 ---
 
