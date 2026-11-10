@@ -3,7 +3,8 @@
 
 * **Caso de Uso Relacionado:** `CU-01`: Registro Administrador
 * **Actores Involucrados:** Superadministrador
-<img width="477" height="1711" alt="DA01" src="https://github.com/user-attachments/assets/f34288bc-2b91-4085-b2dc-5e20441e9989" />
+<img width="477" height="1712" alt="DA01" src="https://github.com/user-attachments/assets/d4c1ce26-9094-4ff8-b370-da6465547f32" />
+
 
 
 
