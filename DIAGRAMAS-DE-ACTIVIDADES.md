@@ -54,7 +54,7 @@
 ## LOGIN Y AUTENTICACIÓN
 ### `DA-01`: Iniciar Sesión
 
-* **Caso de Uso Relacionado:** `CU-01`: Login
+* **Caso de Uso Relacionado:** `CU-01`: Iniciar Sesión
 * **Actores Involucrados:** Superadmin / Admin / Empleado
 
 <img width="457" height="1580" alt="DA01" src="https://github.com/user-attachments/assets/89e3152f-301e-463f-a40c-58482f9b5f1a" />
@@ -62,7 +62,7 @@
 
 **Descripción del Flujo:**
 
-1. **Inicio:** El usuario (Superadmin, Admin o Empleado) ingresa al software y visualiza el formulario de autenticación, procediendo a rellenarlo.
+1. **Inicio:** El usuario ingresa al software y visualiza el formulario de autenticación, procediendo a rellenarlo.
 2. **Validación de Campos:** El sistema evalúa si existen campos vacíos:
    * **Sí (Excepción 1.a):** Muestra una alerta indicando que hay campos vacíos y que no podrá entrar, retornando al formulario.
    * **No / Datos completos:** El sistema procede a validar las credenciales ingresadas.
