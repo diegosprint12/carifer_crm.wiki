@@ -85,3 +85,22 @@
    * **Cancela / Excepción 1.a:** El usuario cancela la acción y finaliza el proceso sin alterar la sesión.
    * **Confirma:** El sistema procede a destruir la sesión activa del usuario.
 3. **Respuesta del Sistema:** El sistema ejecuta la redirección, retornando al usuario al formulario de inicio de sesión y finalizando el flujo.
+
+## INVENTARIO Y COTIZACIONES
+### `DA-01`: Crear Inventario
+
+* **Caso de Uso Relacionado:** `CU-01`: Crear Inventario
+* **Actores Involucrados:** Admin
+<img width="585" height="1763" alt="DA01" src="https://github.com/user-attachments/assets/620e14ed-a7e0-434f-8ab6-8b2fe4f3785a" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El Administrador ingresa al sistema para registrar nuevos productos y el sistema carga el formulario de registro.
+2. **Formulario:** El usuario completa el formulario con Nombre, Código, Cantidad y Precio, decidiendo la acción a realizar:
+   * **Cancela / Excepción 1.b:** El usuario cancela el registro y finaliza el proceso.
+   * **Confirma inserción:** Pasa a validar el ID y verificar la unicidad del código en el sistema.
+3. **Validación del Sistema:** El sistema evalúa si el código se encuentra duplicado:
+   * **Sí / Excepción 1.a:** Aborta la inserción, muestra un error de código, permitiendo al administrador corregir los datos del producto y repetir el llenado del formulario.
+   * **No / Código Único:** Almacena los datos, despliega el producto en pantalla haciéndolo visible, genera un registro automático en la bitácora de auditoría y finaliza con éxito. 
+ 
