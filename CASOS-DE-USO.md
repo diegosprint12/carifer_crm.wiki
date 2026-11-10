@@ -209,15 +209,13 @@
 
 **Secuencia Normal:**
 
-1. El usuario ingresa al sistema.
-2. El sistema carga todos los productos registrados.
-3. El usuario visualiza los datos detallados: cantidad, fecha de inscripción, ventas/cotizaciones asociadas o estado de stock.
-4. El usuario finaliza la consulta o cierra la sesión.
+1. El usuario entra al panel de productos.
+2. El usuario visualiza los datos detallados: cantidad, fecha de inscripción, ventas/cotizaciones asociadas o estado de stock.
+3. El usuario cierra el panel de productos o destruye la sesión.
 
 **Excepciones:**
 
-* **1.a. Credenciales erróneas:** Los datos de ingreso son incorrectos; no se carga el inventario.
-* **1.b. Sesión finalizada:** La sesión se destruye antes de completar la lectura; finaliza el caso de uso.
+* **1.a. Filtro sin resultados**: No retornaron resultados al usarse algún filtrado para búsqueda.
 
 ---
 
