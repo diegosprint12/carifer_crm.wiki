@@ -22,8 +22,7 @@
 
 * **Caso de Uso Relacionado:** `CU-02`: Registro Empleado
 * **Actores Involucrados:** Superadministrador / Administrador
-
-<img width="477" height="1754" alt="DA02" src="https://github.com/user-attachments/assets/8eebb6b7-99c3-4527-a9d1-840a92f8cb67" />
+<img width="476" height="1755" alt="DA02" src="https://github.com/user-attachments/assets/0bdbd9c8-93d0-485e-ac85-0590a23daa71" />
 
 
 **Descripción del Flujo:**
@@ -40,7 +39,8 @@
 
 * **Caso de Uso Relacionado:** `CU-03`: Modificación de Roles
 * **Actores Involucrados:** Superadministrador
-<img width="393" height="1208" alt="DA03" src="https://github.com/user-attachments/assets/6b1853b3-b724-4454-bb06-82c2258a3a09" />
+<img width="394" height="1208" alt="DA03" src="https://github.com/user-attachments/assets/f2601974-69ac-437f-970a-1130efcade3e" />
+
 
 
 **Descripción del Flujo:**
