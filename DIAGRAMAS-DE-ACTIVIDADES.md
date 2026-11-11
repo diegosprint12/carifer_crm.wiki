@@ -200,3 +200,19 @@
 3. **Modificación y Decisión:** El usuario modifica los campos permitidos y confirma la operación, evaluando si cancela la acción:
    * **Sí / Excepción 1.a:** El usuario cancela la operación y finaliza el proceso.
    * **No / Confirma:** El sistema aplica, persiste los cambios y muestra un aviso de validación, concluyendo el flujo con éxito.
+
+### `DA-08`: Confirmar Cotización
+
+* **Caso de Uso Relacionado:** `CU-08`: Confirmar Cotización
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="724" height="1465" alt="DA08" src="https://github.com/user-attachments/assets/d57b627b-f1ef-439e-8105-224359706522" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario ingresa al módulo de cotizaciones, y el sistema carga las cotizaciones activas pendientes por revisión.
+2. **Selección y Detalles:** El Administrador o Empleado selecciona "Ver más detalles", y el sistema despliega la cotización completa.
+3. **Acción y Confirmación:** El usuario presiona el botón de confirmación, el sistema despliega un modal de advertencia confirmando la acción, y el usuario evalúa si cancela manualmente:
+   * **Sí / Excepción 1.a:** El usuario cancela de forma manual la operación y finaliza el proceso.
+   * **No / Confirma acción:** La cotización cambia su estado a **Confirmado** y entra en la categoría de **Cerradas**, concluyendo el flujo con éxito.
