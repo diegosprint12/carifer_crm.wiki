@@ -234,3 +234,20 @@
 3. **Acción y Decisión:** El usuario presiona el botón de rechazo, el sistema despliega un modal de advertencia confirmando la acción, y el usuario evalúa si cancela manualmente la operación:
    * **Sí / Excepción 1.a:** El usuario cancela de forma manual la operación y finaliza el proceso.
    * **No / Confirma acción:** La cotización cambia su estado a **Rechazado** y entra en la categoría de **Cerradas**, concluyendo el flujo con éxito.
+
+
+### `DA-10`: Eliminar Cotización
+
+* **Caso de Uso Relacionado:** `CU-10`: Eliminar Cotización
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="725" height="1423" alt="DA10" src="https://github.com/user-attachments/assets/905d7dca-57e2-4b36-b7c5-f0d223cd95fc" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario ingresa al módulo de cotizaciones, y el sistema carga las cotizaciones activas pendientes por revisión.
+2. **Selección y Detalles:** El Administrador o Empleado selecciona "Ver más detalles", y el sistema despliega la cotización completa.
+3. **Acción y Decisión:** El usuario presiona el botón de eliminación, el sistema despliega un modal de advertencia confirmando la acción, y el usuario evalúa si cancela manualmente la operación:
+   * **Sí / Excepción 1.a:** El usuario cancela de forma manual la operación y finaliza el proceso.
+   * **No / Confirma acción:** La cotización es borrada del sistema y se actualizará el módulo, concluyendo el flujo con éxito.
