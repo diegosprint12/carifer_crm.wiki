@@ -241,8 +241,7 @@
 
 **Excepciones:**
 
-* **1.a. Código duplicado:** El código de cotización es autogenerado. En caso de colisión de ID, el registro falla.
-* **1.b. Cancelación:** El usuario cancela el llenado del formulario; se termina el caso de uso.
+* **1.a. Cancelación:** El usuario cancela el llenado del formulario; se termina el caso de uso.
 
 ---
 
