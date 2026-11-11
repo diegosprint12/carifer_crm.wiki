@@ -206,7 +206,8 @@
 * **Caso de Uso Relacionado:** `CU-08`: Confirmar Cotización
 * **Actores Involucrados:** Admin / Empleado
 
-<img width="724" height="1465" alt="DA08" src="https://github.com/user-attachments/assets/d57b627b-f1ef-439e-8105-224359706522" />
+<img width="725" height="1464" alt="DA08" src="https://github.com/user-attachments/assets/8196aaf2-3469-481b-a5e2-50497f4ec07d" />
+
 
 
 **Descripción del Flujo:**
