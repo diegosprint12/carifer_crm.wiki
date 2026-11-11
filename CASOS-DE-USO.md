@@ -319,8 +319,7 @@
 
 **Excepciones:**
 
-* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
-* **1.b. Cancelación:** El usuario cancela manualmente la operación.
+* **1.A. Cancelación:** El usuario cancela manualmente la operación.
 ---
 ### CASO DE USO 9: Rechazar Cotización
 
@@ -347,8 +346,7 @@
 
 **Excepciones:**
 
-* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
-* **1.b. Cancelación:** El usuario cancela manualmente la operación.
+* **1.A. Cancelación:** El usuario cancela manualmente la operación.
 ---
 ### CASO DE USO 10: Eliminar Cotización
 
@@ -375,5 +373,4 @@
 
 **Excepciones:**
 
-* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
-* **1.b. Cancelación:** El usuario cancela manualmente la operación.
+* **1.A. Cancelación:** El usuario cancela manualmente la operación.
