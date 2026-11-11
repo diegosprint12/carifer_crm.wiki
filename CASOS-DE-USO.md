@@ -319,7 +319,7 @@
 
 **Excepciones:**
 
-* **1.A. Cancelación:** El usuario cancela manualmente la operación.
+* **1.a. Cancelación:** El usuario cancela manualmente la operación.
 ---
 ### CASO DE USO 9: Rechazar Cotización
 
@@ -346,7 +346,7 @@
 
 **Excepciones:**
 
-* **1.A. Cancelación:** El usuario cancela manualmente la operación.
+* **1.a. Cancelación:** El usuario cancela manualmente la operación.
 ---
 ### CASO DE USO 10: Eliminar Cotización
 
@@ -373,4 +373,4 @@
 
 **Excepciones:**
 
-* **1.A. Cancelación:** El usuario cancela manualmente la operación.
+* **1.a. Cancelación:** El usuario cancela manualmente la operación.
