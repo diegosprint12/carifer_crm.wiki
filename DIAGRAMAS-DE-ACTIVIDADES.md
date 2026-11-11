@@ -184,3 +184,19 @@
 2. **Selección y Evaluación:** El Administrador o Empleado selecciona y expande cotizaciones con "Ver más detalles", evaluando si existe un filtro de búsqueda aplicado:
    * **Sí / Sin resultados / Excepción 1.a:** El sistema muestra un mensaje de "No retornaron resultados" y permite reintentar la selección.
    * **No / Visualización normal:** El sistema despliega la cotización completa y el usuario revisa los datos y el estado de la cotización, finalizando el flujo con éxito.
+
+### `DA-07`: Editar Cotización
+
+* **Caso de Uso Relacionado:** `CU-07`: Editar Cotización
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="597" height="1094" alt="DA07" src="https://github.com/user-attachments/assets/f2ab3f7c-d9f0-4463-855c-5fef7c1943a8" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario ingresa al módulo de cotizaciones, y el sistema carga las cotizaciones activas pendientes por revisión.
+2. **Selección y Formulario:** El Administrador o Empleado selecciona la opción de editar, y el sistema muestra el formulario con campos bloqueados y disponibles para edición.
+3. **Modificación y Decisión:** El usuario modifica los campos permitidos y confirma la operación, evaluando si cancela la acción:
+   * **Sí / Excepción 1.a:** El usuario cancela la operación y finaliza el proceso.
+   * **No / Confirma:** El sistema aplica, persiste los cambios y muestra un aviso de validación, concluyendo el flujo con éxito.
