@@ -284,7 +284,7 @@
 **Secuencia Normal:**
 
 1. El usuario ingresa al módulo de **cotizaciones**.
-2. El sistema carga las cotizaciones activas pendientes por revisión.
+2. El sistema carga las cotizaciones activas **pendientes** por revisión.
 3. El usuario selecciona la opción de editar.
 4. El sistema muestra el formulario con campos bloqueados y otros disponibles para edición.
 5. El usuario confirma la operación y el sistema muestra un aviso de validación del cambio.
