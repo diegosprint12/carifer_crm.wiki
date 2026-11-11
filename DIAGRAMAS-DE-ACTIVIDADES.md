@@ -170,7 +170,7 @@
    * **Envía información:** Pasa a almacenar los datos y cargar la nueva cotización en el listado general.
 3. **Respuesta del Sistema:** El sistema almacena los datos, los carga en el listado general, genera el historial de la cotización para rastrear futuras modificaciones y finaliza con éxito.
 
-### `DA-11`: Revisar Cotizaciones
+### `DA-06`: Revisar Cotizaciones
 
 * **Caso de Uso Relacionado:** `CU-06`: Revisar Cotizaciones
 * **Actores Involucrados:** Admin / Empleado
