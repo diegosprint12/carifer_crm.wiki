@@ -169,3 +169,18 @@
    * **Cancela / Excepción 1.a:** El usuario cancela el llenado del formulario y finaliza el proceso.
    * **Envía información:** Pasa a almacenar los datos y cargar la nueva cotización en el listado general.
 3. **Respuesta del Sistema:** El sistema almacena los datos, los carga en el listado general, genera el historial de la cotización para rastrear futuras modificaciones y finaliza con éxito.
+
+### `DA-11`: Revisar Cotizaciones
+
+* **Caso de Uso Relacionado:** `CU-06`: Revisar Cotizaciones
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="568" height="1274" alt="DA06" src="https://github.com/user-attachments/assets/d2b32ff6-e0d0-4925-b46e-042ff11f7db6" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario ingresa al módulo de cotizaciones y el sistema carga las cotizaciones que no estén archivadas.
+2. **Selección y Evaluación:** El Administrador o Empleado selecciona y expande cotizaciones con "Ver más detalles", evaluando si existe un filtro de búsqueda aplicado:
+   * **Sí / Sin resultados / Excepción 1.a:** El sistema muestra un mensaje de "No retornaron resultados" y permite reintentar la selección.
+   * **No / Visualización normal:** El sistema despliega la cotización completa y el usuario revisa los datos y el estado de la cotización, finalizando el flujo con éxito.
