@@ -291,9 +291,7 @@
 
 **Excepciones:**
 
-* **1.a. Credenciales erróneas:** Error de autenticación al intentar acceder al módulo.
-* **1.b. Cancelación:** El usuario cancela manualmente la operación.
-* **1.c. Cierre de sesión:** El usuario destruye la sesión antes de confirmar la acción; finaliza el caso de uso.
+* **1.a. Cancelación:** El usuario cancela manualmente la operación.
 
 ---
 
