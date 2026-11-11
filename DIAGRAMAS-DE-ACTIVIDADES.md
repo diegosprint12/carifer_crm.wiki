@@ -152,3 +152,20 @@
 2. **Visualización y Consulta:** El Administrador o Empleado visualiza los datos detallados, evaluando si se aplica algún filtro de búsqueda:
    * **Sí / Sin resultados / Excepción 1.a:** El sistema muestra un mensaje de "No retornaron resultados" y permite volver a la visualización de datos.
    * **No / Visualización normal:** El usuario finaliza la consulta, cerrando el panel de productos o destruyendo la sesión para dar por concluido el flujo.
+
+
+### `DA-05`: Crear Cotización
+
+* **Caso de Uso Relacionado:** `CU-05`: Crear Cotización
+* **Actores Involucrados:** Admin / Empleado
+
+<img width="451" height="1249" alt="DA05" src="https://github.com/user-attachments/assets/b47ba0f2-1ee6-4dc1-9305-9c1d90651e50" />
+
+
+**Descripción del Flujo:**
+
+1. **Inicio:** El usuario ingresa al módulo de creación de cotizaciones, y el sistema presenta el formulario de entrada (Nombre, Producto, Cantidad, Precio, Dirección y Teléfono).
+2. **Formulario y Decisión:** El Administrador o Empleado completa el formulario y envía la información, evaluando la acción a realizar:
+   * **Cancela / Excepción 1.a:** El usuario cancela el llenado del formulario y finaliza el proceso.
+   * **Envía información:** Pasa a almacenar los datos y cargar la nueva cotización en el listado general.
+3. **Respuesta del Sistema:** El sistema almacena los datos, los carga en el listado general, genera el historial de la cotización para rastrear futuras modificaciones y finaliza con éxito.
