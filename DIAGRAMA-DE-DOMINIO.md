@@ -1,4 +1,4 @@
-# Modelo de Dominio — CARIFER CRM
+# MODELO DE DOMINIO - CARIFER CRM
 
 ## 1. Propósito del Diagrama
 Este diagrama representa los conceptos principales del dominio del negocio de **CARIFER CRM**, sus atributos esenciales y las reglas que rigen sus relaciones. El modelo es completamente independiente de tecnologías de implementación, motores de bases de datos o lenguajes de programación, enfocándose exclusivamente en la lógica operativa de gestión de inventario de calzado, cotizaciones, clientes y auditoría de usuarios.
