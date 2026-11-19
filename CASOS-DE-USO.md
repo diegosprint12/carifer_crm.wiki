@@ -277,7 +277,7 @@
 | **ID / Nombre** | `CU-07`: Editar Cotizaciones |
 | **Descripción** | Proceso mediante el cual el personal autorizado edita cotizaciones. |
 | **Actores** | Empleado, Administrador |
-| **Precondición** | Estar autenticado como Empleado o Administrador. |
+| **Precondición** | Estar autenticado como Empleado o Administrador y la cotización debe estar en estado **Pendiente** |
 | **Postcondición** | Se aplican y persisten los cambios sobre las cotizaciones seleccionadas. |
 <img width="911" height="881" alt="CU07" src="https://github.com/user-attachments/assets/586d6fff-955a-494c-9018-f88dbab8bb99" />
 
