@@ -1,7 +1,8 @@
 ## INICIO
 ### Admin/Superadmin
 <img width="1072" height="561" alt="PANEL ADMIN_SUPERADMIN" src="https://github.com/user-attachments/assets/2798fd3c-9bfd-4037-8bee-3be1ab3c76fa" />
-### Empleado
+
+### Empleado  
 <img width="871" height="461" alt="PANEL EMPLEADO" src="https://github.com/user-attachments/assets/4b811cf3-a135-40f2-ac24-8cd78a22a5c5" />
 
 
