@@ -14,7 +14,7 @@
 <img width="463" height="411" alt="REGISTRO EMPLEADO" src="https://github.com/user-attachments/assets/a72777c3-2d79-4e71-8a58-8e7d55bcc779" />
 
 ### Modificar roles
-<img width="871" height="461" alt="GESTION DE USUARIOS" src="https://github.com/user-attachments/assets/c270f52a-4e37-42ff-b1e7-a4cb798fcc1e" />
+<img width="871" height="561" alt="GESTION DE USUARIOS" src="https://github.com/user-attachments/assets/c270f52a-4e37-42ff-b1e7-a4cb798fcc1e" />
 
 ## LOGIN
 ### Inicio de Sesión
