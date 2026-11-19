@@ -36,7 +36,7 @@
    * **Sí (Excepción 1.a):** Retorna al actor para corregir el nombre duplicado y volver a completar el formulario.
    * **No (Flujo Normal):** El sistema almacena los datos en la base de datos, muestra en pantalla al nuevo usuario tipo Empleado y finaliza el proceso.
 
-### `DA-03`: Modificar de Roles
+### `DA-03`: Modificar Roles
 
 * **Caso de Uso Relacionado:** `CU-03`: Modificación de Roles
 * **Actores Involucrados:** Superadministrador
