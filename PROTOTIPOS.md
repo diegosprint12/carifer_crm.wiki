@@ -14,7 +14,7 @@
 <img width="463" height="411" alt="REGISTRO EMPLEADO" src="https://github.com/user-attachments/assets/a72777c3-2d79-4e71-8a58-8e7d55bcc779" />
 
 ### Modificar roles
-<img width="1224" height="694" alt="GESTION DE USUARIOS" src="https://github.com/user-attachments/assets/c270f52a-4e37-42ff-b1e7-a4cb798fcc1e" />
+<img width="871" height="461" alt="GESTION DE USUARIOS" src="https://github.com/user-attachments/assets/c270f52a-4e37-42ff-b1e7-a4cb798fcc1e" />
 
 ## LOGIN
 ### Inicio de Sesión
@@ -26,7 +26,8 @@
 <img width="476" height="425" alt="REGISTRAR PRODUCTO" src="https://github.com/user-attachments/assets/46bd1266-ab5b-402b-a6a5-8245d4f76e36" />
 
 ### Editar Producto
-<img width="460" height="420" alt="EDITAR PRODUCTO" src="https://github.com/user-attachments/assets/36a669e7-7cb7-465c-aee1-a5492ca9e28d" />
+<img width="497" height="450" alt="EDITAR PRODUCTO" src="https://github.com/user-attachments/assets/5b7abf50-94e9-498f-b1e8-a937ff40070b" />
+
 
 ### Supervisar Inventario
 <img width="758" height="400" alt="GESTION INVENTARIO" src="https://github.com/user-attachments/assets/6d1f034d-f453-4270-89bf-b399b8355294" />
