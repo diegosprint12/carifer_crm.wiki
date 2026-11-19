@@ -35,3 +35,18 @@
 ### Borrar Producto
 <img width="931" height="483" alt="BORRAR PRODUCTO" src="https://github.com/user-attachments/assets/9971216f-049e-422a-a2b7-bb0fe2beefdc" />
 
+## CRUD COTIZACION
+### Panel Cotizaciones
+<img width="897" height="463" alt="PANEL COTIZACIONES" src="https://github.com/user-attachments/assets/6654c7be-9c6a-4bb2-87cc-5169bae9da63" />
+
+### Registrar Cotización
+<img width="814" height="572" alt="REGISTRAR COTIZACION" src="https://github.com/user-attachments/assets/c061a040-8df4-4345-b8f2-91513d0f3bce" />
+
+### Editar Cotización
+<img width="710" height="497" alt="EDITAR COTIZACION" src="https://github.com/user-attachments/assets/64119371-97e7-4e0f-b48c-0421017edac8" />
+
+### Confirmar Cotización
+<img width="731" height="522" alt="CONFIRMAR COTIZACION" src="https://github.com/user-attachments/assets/a6096583-7ebe-4429-8f32-edf292876289" />
+
+### Rechazar Cotización
+<img width="728" height="515" alt="RECHAZAR COTIZACION" src="https://github.com/user-attachments/assets/7d479fe8-ba9d-4723-af95-91a495553c4a" />
